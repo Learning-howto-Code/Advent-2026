@@ -1,9 +1,0 @@
-# KiCad
-.history/
-*-backups/
-*.kicad_prl
-fp-info-cache
-~*.lck
-
-# macOS
-.DS_Store
