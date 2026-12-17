@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cflhbaw13oql0"]
+
+[ext_resource type="Script" uid="uid://dioxvufijoyaa" path="res://ground.gd" id="1_t7tip"]
+[ext_resource type="Texture2D" uid="uid://coa8sntxogs73" path="res://flappy_bird_assets/ground.png" id="2_tv015"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qnqte"]
+size = Vector2(1727, 163)
+
+[node name="Ground" type="Area2D" unique_id=463928278]
+script = ExtResource("1_t7tip")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=7929823]
+texture = ExtResource("2_tv015")
+offset = Vector2(864, 768)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693265274]
+position = Vector2(863, 768)
+shape = SubResource("RectangleShape2D_qnqte")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
